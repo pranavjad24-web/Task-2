@@ -1,0 +1,10 @@
+s,n=map(int,input().split())
+for _ in range(n):
+    if s>0:
+        print("BOOKED")
+        s-=1
+    else:
+        print("HOUSEFULL")
+        break
+if s>0:
+    print(s)
